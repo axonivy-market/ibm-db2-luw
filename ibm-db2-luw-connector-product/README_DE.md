@@ -1,13 +1,15 @@
 # IBM DB2 LUW Connector
 
-Stellt den IBM Db2 LUW (Linux, Unix und Windows) JDBC Treiber zur Verfügung.
+Bietet den IBM Db2 LUW (Linux, Unix und Windows) JDBC-Treiber.
 
 ## Demo
 
-Die Demo zeigt drei einfache Prozesse: Der erste erstellt eine Tabelle in der Db2-Datenbank, der zweite fügt Daten ein und der dritte liest die Daten aus.
+Die Demo zeigt drei einfache Prozesse: Der erste erstellt eine Tabelle in der
+Db2-Datenbank, der zweite fügt Daten ein und der dritte ruft die Daten ab.
 
 ## Setup
 
-Auf der Kommandozeile tippen Sie `cd ibm-db2-luw-connector-demo/docker` und führen dann `docker compose up` aus.
-Nun wir eine IBM Db2 LUW Datenbank in einem Docker Kontainer gestartet.
-Es dauert einige Minuten bis die Datenbank bereit ist.
+Geben Sie in einer Befehlszeile `cd ibm-db2-luw-connector-demo/docker` ein und
+führen Sie `docker compose up` aus. Dadurch wird eine IBM Db2 LUW-Datenbank in
+einem Docker-Container gestartet. Es dauert einige Minuten, bis die Datenbank
+bereit ist.
